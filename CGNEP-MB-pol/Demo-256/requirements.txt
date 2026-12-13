@@ -1,0 +1,4 @@
+calorine==3.3
+ase==3.27.0
+numpy
+matplotlib
