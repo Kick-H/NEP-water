@@ -1,0 +1,10 @@
+potential       ../nep.txt
+velocity        300
+time_step       5
+ensemble        nvt_lan 300 300 100
+dump_thermo     10
+run             200
+ensemble        nve
+dump_thermo     10
+dump_exyz       20
+run             400
