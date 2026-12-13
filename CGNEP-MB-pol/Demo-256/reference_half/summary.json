@@ -1,0 +1,15 @@
+{
+  "model_sha256": "3c6382f5a8496dd36c137401ecfa945287dbb7c332252cb5413bef36eb677bc3",
+  "beads": 256,
+  "mass_u": 18.015,
+  "initial_energy_eV_per_bead": -0.5366093360400987,
+  "first_Fx_eV_per_A": 0.3409979897742925,
+  "finite_difference_Fx_eV_per_A": 0.3409979956359166,
+  "warmup_dt_fs": 5,
+  "nve_dt_fs": 2.5,
+  "seed": 2026,
+  "nve_frames": 81,
+  "nve_mean_K": 282.78419843668973,
+  "max_abs_delta_E_meV_per_bead": 0.013102664384534446,
+  "first_peak_bin_center_A": 2.7750000000000004
+}
